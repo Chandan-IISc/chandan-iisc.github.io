@@ -1,0 +1,585 @@
+# canonical speaker  <-  raw spellings   (videos)
+ 1631  Shatavadhani Dr. R. Ganesh   <-  Shatavadhani Dr R. Ganesh x1058 | Shatavadhani Dr R Ganesh x526 | Shatavadhani Dr. R. Ganesh x138 | Shatavadhani Dr. R Ganesh x111 | Shatavadhani Dr. R Ganeh x4 | Dr R. Ganesh x2 | Dr. R. Ganesh x2 | Vidwan Shatavadhani Dr R Ganesh x2 | Dr. R. ganesh x1 | SHatavadhani Dr R Ganesh x1 | Shatavadhani Dr R Ganesgh x1 | Shatavadhani Dr R ganesh x1 | Shatavadhani Dr. r. Ganesh x1 | Shatavadhani dr R Ganesh x1
+  992  Vidwan Ganeshabhatta Hobli   <-  Vidwan Ganeshabhatta Hobli x769 | Vidwan Ganesha Bhatta Hobli x280 | Vidwan Ganesha Bhat Hobli x14 | Vidwan Ganesha BHatta Hobli x7 | Vidwan Ganeshabhat Hobli x3 | Vidwan Ganeshabhata Hobli x2 | Vidwan ganesha Bhatta Hobli x2 | Vidwan Ganehsabhatta Hobli x1 | Vidwan Ganeshbhatta Hobli x1 | Vidwan ganeshabhatta Hobli x1
+  302  Dr. S. Ranganath   <-  Dr. S. Ranganath x192 | Dr S Ranganath x128 | Dr S. Ranganath x24 | Dr S Ranganatha x4 | Dr. S Ranganath x2 | Dr. S. Ranaganath x2 | Mahamahopadhyaya Dr S. Ranganath x1
+  255  Dr. Gururaja Karjagi   <-  Dr. Gururaja Karjagi x195 | Dr Gururaja Karajagi x44 | Dr. Gururaja Karajagi x31 | DR. Gururaja Karajagi x1 | Dr R Gururaja Karajagi x1 | Dr. Gururraja Karajagi x1 | Gururaja Karajagi x1
+  222  Vidyavachaspati Bannanje Govindacharya   <-  Vidyavachaspati Bannanje Govindacharya x228 | Vidyavachaspati Bannanje Govidacharya x1 | Vidyavachaspati Bannanje Govindachaya x1
+  178  Pandit Jayatheertacharya Malagi   <-  Pandit Jayatheertacharya Malagi x183
+  131  Vidwan Jagadeesha Sharma   <-  Vidwan Jagadeesha Sharma x96 | Vidwan Jagadeesh Sharma x32 | Sri Jagadeesh Sharma x11 | Vidwan Jagadeeshasharma x10 | Vidwan Jagadisha Sharma x5 | Vidwan Jagadeeshsharma x4 | Vidwan Jagadessha Sharma x1 | Vidwan Jhagadeesha Sharma x1
+  104  Vidwan M. L. Narasimhamurthy   <-  Vidwan M L Narasimhamurthy x32 | Vidwan M. L. Narasimhamurthy x31 | Dr. M. L. Narasimhamurthy x16 | Vidwan. M. L. Narasimhamurthy x15 | Dr M L Narasimhamurthy x9 | Vidwan M. L. Narsimhamurthy x7 | Vidwan M L Narsimhamurthy x6 | Dr M. L. Narasimhamurthy x3 | Dr. M. L Narasimhamurthy x1
+   95  Dr. Jyothi Shankar   <-  Dr Jyothi Shankar x91 | Dr Jyoti Shankar x8 | Dr. Jyothi Shankar x6 | Dr Jyorhi Shankar x4 | Dr Jyothi SHankar x4
+   89  Paramapoojya Sri Paramananda Bharathi Swamiji   <-  Paramapoojya Sri Paramananda Bharathi Swamiji x54 | Paramapoojya Sri Paramananda Bharati Swamiji x36 | Paramapoojya Sri Paramanada Bharati Swamiji x1
+   85  Sri Chakravarthy Sulibele   <-  Sri Chakravarthy Sulibele x116 | Sri Chakravarthy Soolibele x8
+   77  Sri Sudarshana Sharma   <-  Sri Sudarshana Sharma x42 | Sri Sudarshan Sharma x24 | Sri Sudarshanasharma x12 | Veda. Brahma. Sri. Sudarshanasharma x9 | Sudarshan Sharma x5 | Sri SUdarshana Sharma x2 | Veda Brahma Sri Sudarshanasharma x1
+   57  Paramapoojya Swami Veereshanandaji Maharaj   <-  Paramapoojya Swami Veereshanandaji Maharaj x53 | Paramapoojya Swami Veereshanandji Maharaj x7 | Swami Veereshanandaji Maharaj x7 | Paramapoojya Veereshanandaji Maharaj x2 | Poojya Swami Veereshanandaji Maharaj x2 | Paramapoojya Swami Veereshanadaji Maharaj x1
+   55  Sri Kashyap Naik   <-  Sri Kashyap Naik x64 | Sri Kashyap N Naik x7 | Sri Kahyap Naik x3 | Kashyap N Naik x1 | Sri Kashyap N. Naik x1 | Sri Kashyap n Naik x1
+   52  Dr. M. C. Prakash   <-  Dr. M. C. Prakash x33 | Dr M C Prakash x14 | Dr M. C. Prakash x13
+   51  Dr. R. P. Joshi   <-  Dr R P Joshi x40 | Dr. R. P. Joshi x19 | Dr R. P. Joshi x15
+   47  Swami Japanandaji Maharaj   <-  Swami Japanandaji Maharaj x6 | Paramapoojya Sri Swami Japanandaji x1
+   46  Dr. Mattur Krishnamurthy   <-  Dr. Mattur Krishnamurthy x29 | Dr. Mattur Krishna Murthy x13
+   45  Sri Sandeep Balakrishna   <-  Sri Sandeep Balakrishna x58 | Sandeep Balakrishna x2 | Sandeep Balramkrishna x1 | Sri Sandeeep Balakrishna x1
+   42  Dr. Krishnaraj Bhat Kutpadi   <-  Dr Krishnaraj Bhat Kutpadi x28 | Dr Krishnaraja Bhat Kutpadi x8 | Dr Krishna Bhat Kutpadi x5 | Vidwan Krishnaraj Bhat Kutpadi x5 | Dr Krsihnaraja Bhat Kutpadi x4 | Vidwan Krishnaraja Bhat Kutpadi x3 | Dr Krishna Raj Bhat Kutpadi x1
+   42  Vidwan S. Shankar   <-  Vidwan S. Shankar x28 | Vidwan S Shankar x13 | Sangeeta Kalaratna Vidwan S. Shankar x7 | Sangeeta Kalaratna Vidwan S Shankar x3 | Dr S Shankar x2 | Sangeetakalaratna Vidwan S. Shankar x1
+   41  Vidwan Hosahalli Keshava Murthy   <-  Vidwan Hosahalli Keshava Murthy x22 | Vidwan Hosahalli Keshavmurthy x17 | Vidwan Hosahalli Keshavamurthy x8
+   38  Sri Arjun Bharadwaj   <-  Sri Arjun Bharadwaj x47 | Arjun Bharadwaj x3 | Sri Arjun Bhardhwaj x3
+   29  Dr. Giridhar Kaje   <-  Dr Giridhar Kaje x25 | Dr. Giridhar Kaje x3 | Dr Giridhar kaje x2
+   29  Dr. K. S. Narayanacharya   <-  Dr. K. S. Narayanacharya x30
+   29  Vidwan Lakshmeesha Tolpadi   <-  Vidwan Lakshmeesha Tolpadi x27 | Vidwan Lakshmish Tolpadi x9
+   28  Prof. A. R. Mitra   <-  Prof. A. R. Mitra x38 | Prof A R Mitra x2
+   26  Vidushi Nirmala Prasad   <-  Vidushi Nirmala Prasad x1
+   25  Sri Hari Ravikumar   <-  Sri Hari Ravikumar x33 | Hari Ravikumar x2 | Dr Hari Ravikumar x1
+   24  Dr. Ramakrishna Pejattaya   <-  Dr Ramakrishna Pejattaya x21 | Dr Ramakrishna Pejatthaya x8 | Astavadhani Dr Ramakrishna Pejatthaya x2
+   24  Paramapoojya Swami Mangalanathanandaji Maharaj   <-  Paramapoojya Swami Mangalanathanandaji Maharaj x16 | Paramapoojya Swami Mangalanathanadaji Maharaj x5 | Poojya Swami Mangalanathanandaji Maharaj x3 | Paramapoojya Swami Mangalanathanadaji maharaj x1 | Paramapoojya Swami Mangalanathandajai Maharaj x1
+   24  Sri B. N. Shashikiran   <-  Sri B. N. Shashikiran x17 | Sri B N Shashikiran x7 | Shashi Kiran B N x2 | B N Shashikiran x1 | Shashi Kiran B. N x1 | Sri B. N. Sahshikiran x1
+   21  Vidwan Dr. K. Srinivas   <-  Vidwan Dr K Srinivas x1 | Vidwan Dr. K. Srinivas x1
+   21  Vidwan Umakanthabhatta   <-  Vidwan Umakanthabhatta x16 | Vidwan Umakantabhatta x8 | Vidwan Umakanth Bhat x3 | Vidwan Umakanthbhatta x2 | Vidwan Umakantha Bhat x1
+   20  Paramapoojya Swami Jagadathmanandaji Maharaj   <-  Paramapoojya Swami Jagadathmanandaji Maharaj x11 | Paramapoojya Swami Jagadatmanandaji Maharaj x11
+   20  Sri Srinidhi K. Parthasarathy   <-  Sri Srinidhi K. Parthasarathy x21 | Sri Srinidhi K Parthasarathy x1
+   19  Vidwan Pavagada Prakashrao   <-  Vidwan Pavagada Prakashrao x20 | Vidwan Pavagada Prakash Rao x1
+   18  Smt. Veena Bannanje   <-  Smt. Veena Bannanje x16 | Smt. Veena bannanje x4
+   17  Dr. Shobha Shashikumar   <-  Dr Shobha Shashikumar x23 | Dr SHobha Shashikumar x5 | Dr. Shobha Shashikumar x3 | Dr Shobha Shashi Kumar x1 | Smt. Shobha Shashikumar x1
+   17  Vidwan Chandrashekhara Kedilaya   <-  Vidwan Chandrashekhara Kedilaya x15 | Vidwan Chandrashekara Kedilaya x6 | Vidwan Chandrashekar Kedilaya x1
+   16  Vidwan Ananthasharma Bhuvanagiri   <-  Vidwan Ananthasharma Bhuvanagiri x17 | Vidwan Anantasharma Bhuvanagiri x2
+   14  Dr. Sibichen K. Mathew   <-  Dr Sibichen K Mathew x15 | Dr Sibichen K. Matthew x2 | Dr Sibichen K. Mathew x1 | Dr. Sibichin K. Mathew x1
+   14  Paramapoojya Swami Nityasthanandaji Maharaj   <-  Paramapoojya Swami Nityasthanandaji Maharaj x8 | Swami Nityasthanandaji Mj x5 | Swami Nityashanandaji Mj x1 | Swami Nitysthanandaji Mj x1
+   14  Vidwan Diwakar Hegade   <-  Vidwan Diwakar Hegade x9 | Sri Diwakar Hegade x5 | Sri Diwakar Hegde x3 | Sri K Diwakar Hegade x2 | Sri K Diwakara Hegade x2 | Vidwan Diwakara Hegade x2 | Sri Diwakar Hagde x1 | Sri Diwakara Hegade x1 | Sri Diwakara Hegde x1
+   13  Dr. K. P. Putturaya   <-  Dr. K. P. Putturaya x20 | Dr K. P. Putturaya x2
+   13  Sri V. Ranganatharao   <-  Sri V. Ranganatharao x8 | Sri V Ranganatha Rao x5 | Sri V Rangantha Rao x2 | V Ranganatharao x1
+   13  Vidwan Ramani S. Shankar   <-  Vidwan Ramani S Shankar x14 | Vidwan Ramani S. Shankar x3 | Vidwan Sri Ramani S. Shankar x3 | Sri Ramani Shankar x1
+   13  Vidyavachaspati Dr. Aralumallige Parthasarathy   <-  Vidyavachaspati Dr. Aralumallige Parthasarathy x15
+   12  Paramapoojya Srimath Swami Harshanandaji Maharaj   <-  Paramapoojya Srimath Swami Harshanandaji Maharaj x11 | Paramapoojya Srimath Swami Harshanadaji Maharaj x5
+   12  Vidwan H. S. Venigopal   <-  Vidwan H S Venigopal x14 | Vidwan H S Venugopal x1
+   11  Dr. H. V. Nagaraja Rao   <-  Dr H V Nagaraja Rao x10 | Dr H V Nagarajarao x3 | H V Nagarajarao x2 | H V Nagaraja Rao x1 | Vidwan H. V. Nagarajarao x1
+   11  Dr. T. V. Venkatachalashastry   <-  Dr. T. V. Venkatachalashastry x9 | Dr T. V . Venkatachalashastry x2 | T V Venkatachala Shastry x2 | Dr T V Venkatachalashastry x1 | Nadoja Dr T V Venkatachalashatry x1 | Nadoja T V Venkatachalashastry x1
+   11  Paramapoojya Shivanubhava Charamurthy Shivarudra Mahaswamiji   <-  Paramapoojya Shivanubhava Charamurthy Shivarudra Mahaswamiji x15
+   10  Dr. A. Ramaswamy Iyengar   <-  Dr. A. Ramaswamy Iyengar x11 | Dr A. Ramaswamy Iyenger x1
+   10  Nadoja S. R. Ramaswamy   <-  Nadoja S R Ramaswamy x7 | Dr S R Ramaswamy x2 | Nadoja S. R. Ramaswamy x2 | S R Ramaswamy x1 | S. R. Ramaswamy x1 | Sri S R Ramaswamy x1
+   10  Smt. M. N. Raniratna Rao   <-  Smt. M. N. Raniratna Rao x8 | Smt. M N Raniratna Rao x4 | Smt. Rani Ratna Rao x1
+   10  Sri S. R. Vijayashankar   <-  Sri S. R. Vijayashankar x10 | Sri S R Vijayashankara x1 | Vidwan Vidyashankar x1
+   10  Vidwan Ananth Hegade Dantalige   <-  Vidwan Ananth Hegade Dantalige x9 | Sri Ananta Hegade Dantalige x3 | Vidwan Ananath Hegade Dantalige x2 | Sri Anantha Hegade Dantalige x1 | Vidwan Ananta Hegade Dantalige x1 | Vidwan Anantha Hegade Dantalige x1
+   10  Vidwan G. S. Natesh   <-  Prof G. S. Natesh x5 | Vidwan G. S. Natesh x5 | Vidwan G S Natesh x1
+    9  Dr. K. S. Kannan   <-  Dr. K. S. Kannan x12 | Prof. K. S. Kannan x2
+    9  Paramapoojya Swami Veereshananda Saraswati   <-  Paramapoojya Swami Veereshananda Saraswati x6 | Paramapoojya Veereshananda Saraswathi x2 | Paramapoojya swami Veereshanandaji Saraswathi x2 | Parmapoojya Swami Veereshananda Saraswathi x1
+    9  Sri S. Suryaprakash   <-  Sri S Suryaprakash x6 | Sri S Suryaorakash x3 | Sri S. Suryaprakash x3
+    9  Sri Y. V. Gundurao   <-  Sri Y. V Gundurao x8 | Sri Y V Gundurao x6 | Sri Y. V. Gundurao x1
+    9  Vidwan Vyasanakere Prabhanjanacharya   <-  Vidwan Vyasanakere Prabhanjanacharya x7 | Vidwan Vyasanakere Prabhajanacharya x3 | Vidwan Vyasanakere Prabhjanacharya x1
+    8  Paramapoojya Swami Chidanandaji Maharaj   <-  Paramapoojya Swami Chidanandaji Maharaj x12 | Swami Chidanandaji Mj x3
+    8  Sri Ananda Subramanyashastry   <-  Sri Ananda Subramanyashastry x9
+    7  Dr. Babu Krishnamurthy   <-  Dr. Babu Krishnamurthy x6 | Dr Babu Krishnamurthy x5 | Sri Babu Krishnamurthy x1
+    7  Dr. S. Anand   <-  Dr S Anand x10
+    7  Paramapoojya Swami Girijatmanandaji Maharaj   <-  Paramapoojya Swami Girijatmanandaji Maharaj x8
+    7  Sri T. N. Anandarao   <-  Sri T. N. Anandarao x8 | Sri T. N. AnandaraO x1 | Sri. T. N. Anandarao x1
+    7  Vidushi Gangamma Keshavamurthy   <-  Vidushi Gangamma Keshavamurthy x14 | Smt. Gangamma Keshavamurthy x2
+    7  Vidushi Samudyata Vishwajit   <-  Vidushi Samudyata Vishwajit x6 | Smt. Samudyata Vishwajith x2 | Vidushi Samudyata Vishwajeet x2
+    6  A. V. Chandrashekhar   <-  A V Chandrashekhar x4 | Nyayamurthy A V Chandrashekar x2 | Sri A V Chandrashekar x2 | A V Chandrashekar x1 | Dr Chandrashekar x1
+    6  Astavadhani Ganeshabhatta Koppalatota   <-  Astavadhani Ganeshabhatta Koppalatota x3 | Ashtavadhani Ganesha Bhatta Koppalatota x2 | Sri Ganeshabhatta Koppalatota x2 | Vidwan Ganeshabhatta Koppalatota x2 | Ganesh Bhatta Koppalatota x1
+    6  Dr. A. V. Nagasampige   <-  Dr. A V Nagasampige x5 | Dr A V Nagasampige x2
+    6  Parama Poojya Swami Chinmayanandaji Maharaj   <-  Parama Poojya Swami Chinmayanandaji Maharaj x1
+    6  Prof. Mangala Kumari   <-  Prof. Mangala Kumari x8
+    6  Sri Chakravarti Soolibe   <-  Sri Chakravarti Soolibe x1
+    6  Vidwan A. Haridasa Bhatta   <-  Vidwan A. Haridasa Bhatta x4 | Vidwan A. Haridasabhatta x2 | Vidwan Haridasa Bhatta x2 | Vidwan A Haridasabhatta x1
+    6  Vidwan Anantha Padmanabha Phatak   <-  Vidwan Anantha Padmanabha Phatak x9 | Ananta Padmanabha Phatak x1
+    6  Vidwan Dattareya Velanakar   <-  Vidwan Dattareya Velanakar x1
+    6  Vidwan Matturu Markandeya Avadani   <-  Vidwan Matturu Markandeya Avadani x16 | Vidwan Mattur Markandeya Avadani x1
+    5  Dr. Jayanthi Manohar   <-  Dr. Jayanthi Manohar x6 | Dr. Jayanti Manohar x1
+    5  Dr. Lakshminarayana   <-  Dr Lakshminarayana x5 | Prof. H S Lakshminarayana Bhat x2
+    5  Dr. Mahesh Bhatta R. Haryadi   <-  Dr Mahesh Bhatta R Haryadi x6 | Mahesh Bhatta Haryadi x1 | Vidwan Mahesh Bhat Haryadi x1
+    5  Dr. P. Ramanuja   <-  Dr P Ramanuja x5
+    5  Hon'ble Justice Sri H. N. Nagamohan Das   <-  Hon'ble Justice Sri H N Nagamohan Das x3 | Nyayamurthy Sri H. N. Nagamohandas x2
+    5  Kumari Pratima   <-  Kumari Pratima x5
+    5  Prof. G. Ashwathanarayana   <-  Prof. G. Ashwathanarayana x5 | Prof G Ashwathanarayana x2 | Prof G. Ashwatthanarayana x1
+    5  Prof. R. L. M. Patil   <-  Prof R. L. M. Patil x3 | Prof R L M Patil x1 | Prof. R. L. M. Patil x1
+    5  Sri K. S. Naveen   <-  Sri K. S. Naveen x5 | Sri K S Naveen x2
+    5  Sri Korgi Shankaranarayana Upadhyaya   <-  Korgi Shankaranarayana Upadhyaya x2 | Sri Korgi Shankaranarayana Upadhyaya x2
+    5  Sri Manjunatha Kollegala   <-  Sri Manjunatha Kollegala x7 | Sri Manjunath Kollegala x1 | Sri Manjunatha Kaollegala x1
+    5  Vidushi Smita Bellur   <-  Vidushi Smita Bellur x7
+    4  Dr. G. B. Harish   <-  Dr G B Harish x4 | Dr G. B. Harish x1 | Dr. G. B. Harish x1
+    4  Dr. M. Chidanandamurthy   <-  Dr. M. Chidanandamurthy x6 | Dr M Chidanandamurthy x1
+    4  Dr. M. K. Sridhara   <-  Dr. M. K. Sridhar x2 | Dr. M. K. Sridhara x2 | Dr M K Sridhar x1 | Prof M K Sridhar x1
+    4  Dr. Mahabaleshwara Bhatta   <-  Dr Mahabaleshwara Bhatta x3 | Vidwan G. Mahabaleshwara bhatta x2 | Dr Dr Mahabaleshwara Bhatta x1 | Vidwan G. Mahabaleshwara Bhatta x1
+    4  Dr. N. Geethacharya   <-  Dr N Geethacharya x2 | Dr N Geetacharya x1 | Dr. N. Geethacharya x1
+    4  Dr. N. K. Ramasheshan   <-  Dr. N. K. Ramasheshan x4
+    4  Dr. Prasad Bapat   <-  Dr Prasad Bapat x7
+    4  Dr. T. S. Channesh   <-  Dr. T. S. Channesh x4 | Dr. T. S. Chennesh x2
+    4  Parmapoojya Sri Advanandendra Saraswati Swamiji   <-  Parmapoojya Sri Advanandendra Saraswati Swamiji x4 | Paramapoojya Advayanandendra Saraswati Swamiji x2
+    4  Prof. Doddarangegowda   <-  Prof Doddarangegowda x4
+    4  Prof. G. Venkatasubbaiah   <-  Prof G Venkatasubbaiah x3 | Prof. G. Venkatasubbaiah x2
+    4  Prof. M. S. Thimmappa   <-  Prof M S Thimmappa x4
+    4  Prof. N. S. Lakshminarayana Bhatta   <-  Prof. N. S. Lakshminarayana Bhatta x6 | Prof. N. S. Lakshminarayanabhatta x1
+    4  Sri H. A. Vasuki   <-  Sri H A Vasuki x6 | Sri H. A. Vasuki x1
+    4  Sri Srisha Karanth   <-  Sri Srisha Karanth x5 | Sri Shrisha Karanth x2 | Sri Sreesha Karanth x1
+    4  Sri V. Nagaraj   <-  Sri V Nagaraj x2 | Sri V. Nagaraj x2 | V Nagaraj x1
+    4  Sri Vikram Phadke   <-  Sri Vikram Phadke x7
+    4  Vidushi Amruta Venkatesh   <-  Vidushi Amruta Venkatesh x5 | Vidushi Amruta venkatesh x1 | Vidushi Amrutha Venkatesh x1
+    4  Vidwan Ananthapadmanabha Adiga   <-  Vidwan Ananthapadmanabha Adiga x8
+    4  Vidwan Nivane Ganeshbhat   <-  Vidwan Nivane Ganeshbhat x4 | Vidwan Nivane Ganesh Bhat x1
+    3  Dr. C. B. Patil   <-  Dr C B Patil x2 | Dr C. B. Patil x2 | Dr. C. B. Patil x1
+    3  Dr. Chiranjeevi Singh   <-  Dr. Chiranjeevi Singh x2 | Sri Chiranjeev Singh x2 | Sri Chiranjeevi Singh x1
+    3  Dr. H. N. Muralidhara   <-  Dr. H. N. Muralidhara x3
+    3  Dr. H. S. Venkateshamurthy   <-  Dr. H. S. Venkateshamurthy x3 | Dr. H. S. Venkateshmurthy x3
+    3  Dr. K. Satyanarayana   <-  Dr. K. Satyanarayana x4 | Vidushi Sita Satyanarayana x1
+    3  Dr. Keyur R. Karagudari   <-  Dr. Keyur R. Karagudari x4
+    3  Dr. Mahesha Adakoli   <-  Dr Mahesh Adakoli x2 | Dr. Mahesha Adakoli x2 | Dr Mahesh Adakali x1
+    3  Dr. Mallepuram G. Venkatesh   <-  Dr. Mallepuram G Venkatesh x2 | Mallepuram G Venkatesh x1 | Prof Mallepuram G Venkatesh x1
+    3  Dr. Naveen Bhatta Gangotri   <-  Dr Naveen Bhatta Gangotri x4
+    3  Dr. R. Sheshashastry   <-  Dr R Sheshashastry x2 | Dr R Sheshastry x1 | Dr. R. Shesha Shastry x1 | Dr. R. Sheshashastry x1
+    3  Dr. Sebastian Joseph   <-  Dr Sebastian Joseph x4
+    3  Dr. Srinivas Varakhedi   <-  Dr. Srinivas Varakhedi x2 | Prof Shrinivasa Varakhedi x1 | Prof Srinivas Varakhedi x1 | Prof. Shrinivasa Varakhedi x1 | Srinivas Varakhedi x1
+    3  Dr. U. Suryanath Kamath   <-  Dr Suryanatha Kamath x1 | Dr U Suryanatha Kamath x1 | Dr. U. Suryanath Kamat x1 | Dr. u. Suryanath Kamath x1
+    3  Dr. Vijayabharati   <-  Dr. Vijayabharati x3
+    3  Dr. Vishnubhatta   <-  Dr Vishnubhatta x4
+    3  Hon'ble Justice M. N. Venkatachaliah   <-  Hon'ble Justice M N Venkatachaliah x3
+    3  Hon'ble Justice Sri N. Kumar   <-  Hon'ble Justice Sri N Kumar x2 | Sri N Kumar x1
+    3  Karnataka Kalasri C. Ramadas   <-  Karnataka Kalasri C. Ramadas x2 | Karnataka Kalasri c. Ramdas x1
+    3  Pandith Dr. Ashoka Huggannanavar   <-  Pandit Ashok Huggannanavar x2 | Pandith Dr Ashoka Huggannanavar x2 | Pandith Ashok Huggannanavar x1
+    3  Prof. G. S. Siddalingaiah   <-  Prof. G. S. Siddalingaiah x2 | Dr. Siddalingaiah x1
+    3  Prof. M. R. Nagaraju   <-  Prof. M. R. Nagaraju x2 | Prof M. R. Nagaraju x1
+    3  Prof. P. V. Narayana   <-  Prof. P. V. Narayana x4
+    3  Smt. Manjushree Hegde   <-  Smt. Manjushree Hegde x3 | Manjushree Hegde x1 | Manjusree Hegde x1
+    3  Sri Prakash Hegde   <-  Sri Prakash Hegde x4 | Sri Prakash Hegade x2
+    3  Sri R. Rajashekar   <-  Sri R Rajashekar x4 | Sri R. Rajashekar x1
+    3  Sri S. Srinivasashetty   <-  Sri S Srinivasashetty x3 | Sri Srinivasa Shetty x1
+    3  Sri S. Vishveshwaraiah   <-  Sri S. Vishveshwaraiah x5
+    3  Sri Suresh Moona   <-  Sri Suresh Moona x3
+    3  Sri T. R. Anantharamu   <-  Sri T R Anantaramu x1 | Sri T. R. Anantaramu x1 | Sri T. R. Anantharamu x1
+    3  Swami Adityananda Saraswati   <-  Swami Adityananda Saraswati x4
+    3  Vidushi Saraswathi Kumar   <-  Vidushi Saraswathi Kumar x2 | Vidushi Saraswati Kumar x2 | Vidushi B. S. Saraswati Kumar x1
+    3  Vidwan Chandrashekara Bhatta   <-  Vidwan Chandrashekara Bhatta x3 | Dr. Chandrashekar Bhatta x2
+    3  Vidwan Hitlalli Suryanarayana Bhatta   <-  Vidwan Hitlalli Suryanarayana Bhatta x3 | Vidwan Hitlalli Suryanarayna Bhatta x1
+    3  Vidwan K. L. Shankaranarayana Jois   <-  Vidwan K. L. Shankaranarayana Jois x3
+    3  Vidwan Praveen D. Rao   <-  Vidwan Praveen D. Rao x1
+    3  Vidwan Rakesh Datta   <-  Vidwan Rakesh Datta x3 | Chi. Rakesh Datta x2
+    3  Vidwan Ramachandrasharma Tyagali   <-  Vidwan Ramachandrasharma Tyagali x4
+    3  Vidwan Sheshachalasharma   <-  Vidwan Sheshachalasharma x3 | Vidwan Sheshachala Sharma x1
+    3  Vidwan Subramanya Bhat   <-  Vidwan Subramanya Bhat x4
+    2  Dr. Ajakala Girisha Bhat   <-  Dr Ajakkala Girish Bhat x1 | Dr. Ajakala Girisha Bhat x1
+    2  Dr. B. Janardhan Bhat   <-  Dr B Janardhan Bhat x3 | Dr B. Janardhan Bhat x1
+    2  Dr. B. V. Acharya   <-  Dr B V Acharya x2
+    2  Dr. C. N. Ramachandran   <-  Dr C N Ramachandran x2
+    2  Dr. D. B. Ramachandrachar   <-  Dr. D. B. Ramachandrachar x2 | Dr D B Ramachandrachar x1
+    2  Dr. Gajanana Sharma   <-  Dr. Gajanana Sharma x2 | Sri Gajanana Sharma x1 | Sri Gajanna Sharma x1
+    2  Dr. K. R. Ganesh   <-  Dr K R Ganesh x3
+    2  Dr. K. Vidyashankar   <-  Dr. K. Vidyashankar x3
+    2  Dr. M. D. Srinivas   <-  Dr. M. D. Srinivas x2 | Prof. M D Srinivas x1
+    2  Dr. M. M. Gupta   <-  Dr. M. M. Gupta x2 | Prof M M Gupta x1
+    2  Dr. M. Shivakumaraswamy   <-  Dr. M. Shivakumaraswamy x2 | Dr M Shivakumaraswamy x1
+    2  Dr. N. S. Taranath   <-  Dr N S Taranath x1 | Dr. N. S. Taranath x1
+    2  Dr. Narahalli Balasubramanya   <-  Dr. Narahalli Balasubramanya x2 | Dr Narahalli Balasubrahmanya x1
+    2  Dr. Prakash C. Rao   <-  Dr. Prakash C. Rao x3
+    2  Dr. R. Shankar   <-  Dr. R. Shankar x3
+    2  Dr. R. Sumateendra Nadiga   <-  Dr. R. Sumateendra Nadiga x1
+    2  Dr. S. Hemalatha   <-  Dr. S. Hemalatha x3
+    2  Dr. S. K. Aruni   <-  Dr S K Aruni x3
+    2  Dr. T. V. Sathyanarayana   <-  Dr. T. V. Sathyanarayana x2 | Dr T V Sathyanarayana x1
+    2  Dr. Vinayachandra Banavathi   <-  Dr Vinayachandra Banavathi x2 | Dr Vinayachandra Banavathy x2
+    2  Hon'ble Justice Dr. N. Santosh Hegde   <-  Hon'ble Justice Dr N Santosh Hegde x1 | Hon'ble Justice Dr. N. Santosh Hegde x1
+    2  Hon'ble Justice Dr. Shivaraj V. Patil   <-  Hon'ble Justice Dr Shivaraj V Patil x2
+    2  Hon'ble Justice S. Rajendra Babu Das   <-  Hon'ble Justice S. Rajendra Babu Das x2
+    2  Hon'ble Justice Sri K. Sreedhar Rao   <-  Hon'ble Justice Sri K. Sreedhar Rao x2
+    2  Hon'ble Justice Sri V. Jagannathan   <-  Hon'ble Justice Sri V. Jagannathan x2
+    2  Justice Dr. M. Rama Jois   <-  Dr M Ramajois x1 | Justice Dr M. Rama Jois x1
+    2  Kumari S. Hiranmayi   <-  Kumari Hiranmayi x1 | Kumari S Hirnmayi x1 | Kumari S. Hiranmayi x1
+    2  Pandit Sankalp Kalavidarinda   <-  Pandit Sankalp Kalavidarinda x2
+    2  Pandith Vishwanath Nakod   <-  Pandith Vishwanath Nakod x2 | Pandit Vishwanath Nakod x1
+    2  Prof. C. S. Yogananda   <-  Prof. C. S. Yogananda x2 | Prof C. S. Yogananda x1
+    2  Prof. G. S. Ranganath   <-  Prof G. S. Ranganath x1 | Prof. G. S. Ranganath x1
+    2  Prof. Haldodderi Sudheendra   <-  Prof Haldodderi Sudheendra x2
+    2  Prof. K. R. Narasimha Shetty   <-  Prof K. R. Narasimha Shetty x2
+    2  Prof. Krishna Raj   <-  Prof Krishna Raj x3 | Prof. Krishna Raj x1
+    2  Prof. N. Krishnaprasad Kamath   <-  Prof N Krishnaprasad Kamath x2
+    2  Prof. Premashekara   <-  Prof Premashekar x1 | Prof. Premashekara x1
+    2  Prof. V. Narayanaswami   <-  Prof V. Narayanaswami x2
+    2  Sangeeta Kalanidhi Vidyabhushana   <-  Sangeeta Kalanidhi Vidyabhushana x2
+    2  Smt. Bharati Pratap   <-  Smt. Bharati Pratap x2
+    2  Smt. H. G. Shobha   <-  Smt. H. G. Shobha x3
+    2  Smt. Nirupama Rajendra   <-  Smt. Nirupama Rajendra x4
+    2  Smt. Veena Nagaraj   <-  Smt. Veena Nagaraj x3
+    2  Sri A. R. Mahadevaiah   <-  Sri A R Mahadevaiah x2
+    2  Sri B. V. Kulkarni   <-  Pra. Chi. Kulkarni x1 | Sri B V Kulkarni x1 | Sri B. V. Kulkarni x1
+    2  Sri Beluru Ramamurthy   <-  Beluru Ramamurthy x1 | Sri Beluru Ramamurthy x1
+    2  Sri H. S. Ghaligi   <-  Sri H. S. Ghaligi x2
+    2  Sri Koushik Ital Sangadigaru   <-  Sri Koushik Ital Sangadigaru x2
+    2  Sri M. Narasimhamurthy   <-  Sri M. Narasimhamurthy x2
+    2  Sri M. S. Satyu   <-  Sri M. S. Satyu x2
+    2  Sri N. S. Brahmanyateertha   <-  Sri N. S. Brahmanyateertha x3 | Sri Brahmanyateertha x1
+    2  Sri Prakash Sontakke   <-  Sri Prakash Sontakke x2 | Pandit Prakash Sontakke x1
+    2  Sri Rohith Chakrateertha   <-  Sri Rohith Chakrateertha x3
+    2  Sri S. Karthick   <-  Sri S Karthick x1 | Sri S. Karthick x1
+    2  Sri T. A. P. Shenoy   <-  Sri T. A. P. Shenoy x2 | Sri T A P Shenoy x1
+    2  Sri V. N. Subbarao   <-  Sri V. N. Subbarao x2 | Sri V N Subba Rao x1 | Sri V. N. Subba Rao x1
+    2  Sri Vijay Gonhalu   <-  Sri Vijay Gonhalu x2 | Sri Vijay Gonahalu x1
+    2  Vidushi Dr. Jayaprada Ramamurthy   <-  Vidushi Dr. Jayaprada Ramamurthy x2
+    2  Vidushi Kumari S. Aishwarya   <-  Vidushi Kumari S Aishwarya x2
+    2  Vidushi M. S. Sheela   <-  Vidushi M S Sheela x2 | Sangeeta Kalaratna Vidushi M. S. Sheela x1
+    2  Vidushi Meghana Kulkarni   <-  Smt. Meghana Kulkarni x1 | Vidushi Meghana Kulkarni x1
+    2  Vidushi Ranjani Vasuki   <-  Dr. Ranjani Vasuki x2 | Vidushi Ranjani Vasuki x2
+    2  Vidushi Uma Kumar   <-  Vidushi Uma Kumar x1 | Vidushi Uma kumar x1
+    2  Vidushi Varijasree   <-  Vidushi Varijasree x2
+    2  Vidwan Aanooru Phanidra Sharma   <-  Vidwan Aanooru Phanidra Sharma x3
+    2  Vidwan Abhiram Bode   <-  Vidwan Abhiram Bode x4
+    2  Vidwan Eashwar Iyer   <-  Vidwan Eashwar Iyer x2 | Vidwan Eshwar Iyer x2
+    2  Vidwan Ga. Na. Bhat   <-  Vidwan Ga. Na. Bhat x2 | Vidwan Ga. Na Bhatta x1 | Vidwan Ga. na Bhatta x1
+    2  Vidwan K. V. Krishnaprasad   <-  Vidwan K. V. Krishnaprasad x2
+    2  Vidwan R. N. Taranathan   <-  Vidwan R. N. Taranathan x3
+    2  Vidwan R. N. Thyagarajan   <-  Vidwan R. N. Thyagarajan x3
+    2  Vidwan Ramakrishna Hegade   <-  Vidwan Ramakrishna Hegade x4
+    1  Adv. Dr. Sunil Gokhale   <-  Adv. Dr. Sunil Gokhale x1
+    1  Astavadhani Dr. Venkatesha Kulkarni   <-  Astavadhani Dr Venkatesha Kulkarni x2
+    1  Avadhani Dr. Shankar Rajaraman   <-  Avadhani Dr Shankar Rajaraman x1
+    1  Avadhani Sri Umamaheshwara N.   <-  Avadhani Sri Umamaheshwara N x2
+    1  B. Sri Raveendra   <-  B Sri Raveendra x1
+    1  Chi. Jaswanth   <-  Chi. Jaswanth x2
+    1  Dr. A. V. Prasanna   <-  Dr A V Prasanna x1
+    1  Dr. Ali Khwaja   <-  Dr Ali Khwaja x1
+    1  Dr. Amrutavalli   <-  Dr. Amrutavalli x1
+    1  Dr. Asha   <-  Dr. Asha x1
+    1  Dr. Ashwin Mahesh   <-  Dr Ashwin Mahesh x1 | Dr. Ashwin Mahesh x1
+    1  Dr. B. A. Viveka Rai   <-  Dr B A Viveka Rai x1 | Dr. B. A. Viveka Rai x1
+    1  Dr. B. N. Gangadhara   <-  Dr. B. N. Gangadhara x1
+    1  Dr. B. S. Shylaja   <-  Dr B S Shylaja x1
+    1  Dr. Balaram Shukla   <-  Dr Balaram Shukla x1 | Dr Balram Shukla x1
+    1  Dr. C. Abraham Varghese   <-  Dr C Abraham Varghese x1
+    1  Dr. C. S. Aravinda   <-  Dr. C. S. Aravinda x1
+    1  Dr. C. S. Harindranath   <-  Dr C S Harindranath x1 | Dr. C. S. Harindranath x1
+    1  Dr. C. V. Venkatachalan   <-  Dr. C. V. Venkatachalan x2
+    1  Dr. D. G. Jeevankumar   <-  Dr D G Jeevankumar x1
+    1  Dr. D. V. Paramashivamurthy   <-  Dr D V Paramashivamurthy x2
+    1  Dr. D. Yoganandarao   <-  Dr D Yoganandarao x2
+    1  Dr. Diwakara Bhat   <-  Dr Diwakar Bhat x1 | Dr Diwakara Bhat x1
+    1  Dr. G. S. Mudambadittaya   <-  Dr G S Mudambadittaya x1 | Dr. G. S. Mudambadittaya x1
+    1  Dr. H. K. Katty   <-  Dr. H. K. Katty x2
+    1  Dr. H. P. Shashidharamurthy   <-  Dr. H. P. Shashidharamurthy x2
+    1  Dr. H. R. Krishnamurthy   <-  Dr. H. R. Krishnamurthy x1
+    1  Dr. H. S. Gopalarao   <-  Dr H S Gopalarao x1
+    1  Dr. H. Satyanarayanacharya   <-  Dr. H. Satyanarayanacharya x2
+    1  Dr. Himagirish K. Rao   <-  Dr Himagirish K Rao x2
+    1  Dr. Ho. Srinivas   <-  Dr. Ho. Srinivas x1
+    1  Dr. K. B. Sudarshan   <-  Dr. K. B. Sudarshan x1
+    1  Dr. K. C. Shivareddy   <-  Dr. K. C. Shivareddy x2
+    1  Dr. K. E. Devanathan   <-  Dr K E Devanathan x1 | Dr K E Devnathan x1
+    1  Dr. K. G. Narayana Prasad   <-  Dr K G Narayana Prasad x1
+    1  Dr. K. Lakshmeesha   <-  Dr. K. Lakshmeesha x2
+    1  Dr. K. N. Ganeshaiah   <-  Dr. K. N. Ganeshaiah x1
+    1  Dr. K. R. Madhusudana   <-  Dr. K. R. Madhusudana x2
+    1  Dr. K. Shivashankar   <-  Dr K Shivashankar x1
+    1  Dr. K. Sripati Shastry   <-  Dr K Sripati Shastry x1
+    1  Dr. Karuna Vijayendra   <-  Dr Karuna Vijayendra x1
+    1  Dr. M. Jamuna   <-  Dr M Jamuna x1
+    1  Dr. M. N. Anantaraman   <-  Dr. M. N. Anantaraman x2
+    1  Dr. M. R. Sitaramu   <-  Dr M R Sitaramu x2
+    1  Dr. M. Venkataswamy   <-  Dr. M. Venkataswamy x1
+    1  Dr. Mekhala Venkatesh   <-  Dr. Mekhala Venkatesh x1 | Dr. Mekhala venkatesh x1
+    1  Dr. N. S. Leela   <-  Dr. N. S. Leela x2
+    1  Dr. N. Shivanna   <-  Dr. N. Shivanna x2
+    1  Dr. N. Someshwara   <-  Dr. N. Someshwara x1
+    1  Dr. Naganagowda   <-  Dr. Naganagowda x1
+    1  Dr. Nataraj Naidu   <-  Dr Nataraj Naidu x2
+    1  Dr. Navaneeta Chowdhary   <-  Dr. Navaneeta Chowdhary x1
+    1  Dr. Navaratna S. Rajaram   <-  Dr Navaratna S Rajaram x1
+    1  Dr. Niranjan P.   <-  Dr Niranjan P x2
+    1  Dr. P. S. Geetha   <-  Dr. P. S. Geetha x2
+    1  Dr. P. V. Krishnamurthy   <-  Dr P V Krishnamurthy x1
+    1  Dr. Padekallu Vishnu Bhatta   <-  Dr Padekallu Vishnu Bhatta x1
+    1  Dr. Punith N.   <-  Dr Punith N x2
+    1  Dr. R. Balasubramanyam   <-  Dr R Balasubramanyam x2
+    1  Dr. R. G. Malagi   <-  Dr. R. G. Malagi x1
+    1  Dr. R. Mohankumar Kadam   <-  Dr. Mohankumar Kadam x1 | Dr. R. Mohankumar Kadam x1
+    1  Dr. Raghavendra Bhatta   <-  Dr Raghavendra Bhatta x1
+    1  Dr. Rajashekhar C. Jaka   <-  Dr Rajashekhar C Jaka x2
+    1  Dr. Rajashekhar Mysore   <-  Dr Rajashekhar Mysore x2
+    1  Dr. Ramachandra Bhat Kotemane   <-  Dr Ramachandra Bhat Kotemane x2
+    1  Dr. Rashmi Prasad   <-  Dr Rashmi Prasad x2
+    1  Dr. Ravindra Gururaja Katoti   <-  Dr. Ravindra Gururaja Katoti x1
+    1  Dr. Ravishankar H. R.   <-  Dr Ravishankar H R x2
+    1  Dr. Ritendra Sharma   <-  Dr Ritendra Sharma x2
+    1  Dr. S. Nagabhhushana   <-  Dr S. Nagabhhushana x1 | Dr S. Nagabhushana x1
+    1  Dr. S. R. Leela   <-  Dr. S. R. Leela x2
+    1  Dr. S. Sundararajan   <-  Dr S Sundararajan x1
+    1  Dr. Sampath Kumar K.   <-  Dr Sampath Kumar K x2
+    1  Dr. Sarala Krishnamurthy   <-  Dr Sarala Krishnamurthy x2
+    1  Dr. Shadaksharaiah   <-  Dr. Shadaksharaiah x1
+    1  Dr. Shivaram H. V.   <-  Dr Shivaram H V x2
+    1  Dr. Srinivas Kaveri   <-  Dr. Srinivas Kaveri x1
+    1  Dr. Sriramabhat   <-  Dr. Sriramabhat x1
+    1  Dr. Srishyla M. Badami   <-  Dr Srishyla M Badami x1
+    1  Dr. Subhash Sharma   <-  Dr Subhash Sharma x1
+    1  Dr. Surya Hebbar   <-  Dr Surya Hebbar x2
+    1  Dr. T. K. Chandrashekar   <-  Dr. T. K. Chandrashekar x2
+    1  Dr. T. R. Chandrashekar   <-  Dr. T. R. Chandrashekar x2
+    1  Dr. T. S. Sathyvathi   <-  Dr T S Sathyvathi x1
+    1  Dr. Udayaravi Shastry   <-  Dr Udayaravi Shastry x1 | Dr. Udayaravi Shastry x1
+    1  Dr. V. B. Arati   <-  Dr. V. B. Arati x2
+    1  Dr. V. Vijayalakshmi   <-  Dr. V. Vijayalakshmi x2
+    1  Dr. Venimadhavashastry B. Joshi   <-  Dr Venimadhavashastry B Joshi x2
+    1  Dr. Vikram S. Biligiri   <-  Dr Vikram S Biligiri x2
+    1  Dr. Y. C. Bhanumati   <-  Dr Y C Bhanumati x1
+    1  Dr. Y. Lingaraju Yele   <-  Dr. Y. Lingaraju Ele x1 | Dr. Y. Lingaraju Yele x1
+    1  G. R. Gopinath   <-  G. R. Gopinath x1
+    1  G. S. Shylaja   <-  G S Shylaja x2
+    1  Hon'ble Justice M. F. Saldanha   <-  Hon'ble Justice M. F. Saldanha x1
+    1  Hon'ble Justice Sri Arali Nagaraj   <-  Hon'ble Justice Sri Arali Nagaraj x1
+    1  Hon'ble Justice U. L. Bhatt   <-  Hon'ble Justice U. L. Bhatt x1
+    1  Hon'ble Justice V. G. Sabhahit   <-  Hon'ble Justice V. G. Sabhahit x1
+    1  Hon'ble Justice V. S. Malimath   <-  Hon'ble Justice V S Malimath x1
+    1  J. N. Jagannathan   <-  J N Jagannathan x1
+    1  Justice D. V. Shailendra Kumar   <-  Justice D. V. Shailendra Kumar x1
+    1  Justice Krishna S. Dikshit   <-  Justice Krishna S Dikshit x1
+    1  Kalaimamani Denkanikotteyi V. Mani   <-  Kalaimamani Denkanikotteyi V mani x1
+    1  Karnataka Kalasri V. L. Bheemachar   <-  Karnataka Kalasri V. L. Bheemachar x1
+    1  Karnataka Kalasri Vidushi Usha Ramamurthy   <-  Karnataka Kalasri Vidushi Usha Ramamurthy x1
+    1  Kumari Aishwarya Vidya Raghunath   <-  Kumari Aishwarya Vidya Raghunath x1
+    1  Kumari Anagha Bhat   <-  Kumari Anagha Bhat x1
+    1  Kumari Anjali Raveendra   <-  Kumari Anjali Raveendra x1
+    1  Kumari Bhumika Madhusudan   <-  Kumari Bhumika Madhusudan x1
+    1  Kumari Dipika Bhat   <-  Kumari Dipika Bhat x2
+    1  Kumari K. Lavanya   <-  Kumari K. Lavanya x1
+    1  Kumari Malasree Kanavi   <-  Kumari Malasree Kanavi x1
+    1  Kumari Priya Purushottham   <-  Kumari Priya Purushottham x1
+    1  Kumari Sahana Chandrashekar   <-  Kumari Sahana Chandrashekar x1
+    1  Kumari Smriti G. Koushik   <-  Kumari Smriti G. Koushik x2
+    1  Kumari Tejaswini Malagi   <-  Kumari Tejaswini Malagi x1
+    1  Laksmisha Gamaka Patashaleya   <-  Laksmisha Gamaka Patashaleya x1
+    1  Miss Aditi Vasistha   <-  Miss Aditi Vasistha x1
+    1  Mr. Pascal A. Nazareth   <-  Mr Pascal A. Nazareth x1
+    1  Mr. Sajana Poovayya   <-  Mr Sajana Poovayya x1
+    1  Mr. Sharad Jawali   <-  Mr Sharad Jawali x1
+    1  Mrs. Nalina   <-  Mrs Nalina x2
+    1  Nadoja M. H. Krishanaiah   <-  Nadoja M. H. Krishanaiah x1
+    1  Nadoja N. Desouza   <-  Nadoja N. Desouza x1
+    1  Nyayamurthy R. Gurururajan   <-  Nyayamurthy R. Gurururajan x1
+    1  Pandit Bapu Padmanabha   <-  Pandit Bapu Padmanabha x1
+    1  Pandit Dhanjaya Hegade   <-  Pandit Dhanjaya Hegade x1
+    1  Pandit Omkar Havaldar   <-  Pandit Omkar Havaldar x1
+    1  Pandit Poorvi Nimgaukar   <-  Pandit Poorvi Nimgaukar x1
+    1  Pandit Pranamitaroy Mukharjee   <-  Pandit Pranamitaroy Mukharjee x1
+    1  Pandit Raghavendra Gudi   <-  Pandit Raghavendra Gudi x1
+    1  Pandit Saniya Patankar   <-  Pandit Saniya Patankar x1
+    1  Pandit Shankar Kabadi   <-  Pandit Shankar kabadi x1
+    1  Pandit Siddaramaiah Matpati   <-  Pandit Siddaramaiah Matpati x1
+    1  Pandit Siddhartha Belamannu   <-  Pandit Siddhartha Belamannu x2
+    1  Pandit Sreedhara Kulkarni   <-  Pandit Sreedhara Kulkarni x1
+    1  Pandit Vinayak Torvi   <-  Pandit Vinayak Torvi x1
+    1  Pandit Vyasamurthy Katti   <-  Pandit Vyasamurthy Katti x1
+    1  Pandit Yadavrao Pad   <-  Pandit Yadavrao Pad x1
+    1  Pandith Ananta Bhagavat   <-  Pandit Ananta Bhagavat x1 | Pandith Ananta Bhagavat x1
+    1  Pandith Milind Chittal   <-  Pandith Milind Chittal x2
+    1  Pandith Milind Kulkarni   <-  Pandit Milind Kulkarni x1 | Pandith Milind Kulkarni x1
+    1  Pandith Parameshwara Hegde   <-  Pandit Parameshwara Hegde x1 | Pandith Parameshwara Hegde x1
+    1  Pandith Poornima Bhat Kulkarni   <-  Pandith Poornima Bhat Kulkarni x2
+    1  Pandith Ravikiran   <-  Pandith Ravikiran x2
+    1  Pandith Sri Kashinath Pattar   <-  Pandit Sri Kashinath Pattar x1 | Pandith Sri Kashinath Pattar x1
+    1  Pandith Vishal Hegde   <-  Pandit Vishal Hegde x1 | Pandith Vishal Hegde x1
+    1  Poojya Swami Brahmanandaji   <-  Poojya Swami Brahmanandaji x1
+    1  Prince Rama Varma   <-  Prince Rama Varma x1
+    1  Prof. A. Prasanna Kumar   <-  Prof. A. Prasanna Kumar x2
+    1  Prof. A. S. N. Shastryji   <-  Prof A. S. N. Shastryji x1
+    1  Prof. B. M. Kumaraswamy   <-  Prof. B. M. Kumaraswamy x2 | Vidwan Kumaraswamy x1
+    1  Prof. B. Ramesh Babu   <-  Prof B. Ramesh Babu x1
+    1  Prof. C. Naganna   <-  Prof C Naganna x2
+    1  Prof. H. R. Ramakrishnarao   <-  Prof. H. R. Ramakrishnarao x2
+    1  Prof. K. B. Akhilesh   <-  Prof K. B. Akhilesh x1
+    1  Prof. K. G. Nagarajappa   <-  Prof K. G. Nagarajappa x1
+    1  Prof. K. Narahari   <-  Prof K Narahari x1 | Prof. K Narahari x1
+    1  Prof. K. S. Madhusudana   <-  Prof K. S. Madhusudana x1
+    1  Prof. Kru. Narahari   <-  Prof. Kru. Narahari x2
+    1  Prof. Lakshmi Chandrashekar   <-  Prof Lakshmi Chandrashekar x1 | Prof. Lakshmi Chandrashekar x1
+    1  Prof. M. A. Hegde   <-  Prof M. A. Hegde x1
+    1  Prof. M. G. Manjunath   <-  Prof. M. G. Manjunath x2
+    1  Prof. M. V. Nadkarni   <-  Prof M. V. Nadkarni x1
+    1  Prof. P. V. Krishnabhatta   <-  Prof. P. V. Krishnabhatta x1
+    1  Prof. P. V. Nagaraja   <-  Prof P V Nagaraja x1
+    1  Prof. S. L. Srinivasamurthy   <-  Prof S. L. Srinivasamurthy x1
+    1  Prof. S. Naganath   <-  Prof S. Naganath x2
+    1  Prof. V. Raghu   <-  Prof V Raghu x1
+    1  Rama Ramachandrarao   <-  Rama Ramachandrarao x1
+    1  S. L. Bhyarappa   <-  S L Bhyarappa x1
+    1  S. N. Sridhar   <-  S N Sridhar x2
+    1  Sangeeta Kalaratna Prof. Mysuru V. Subramanya   <-  Sangeeta Kalaratna Prof. Mysuru V. Subramanya x1
+    1  Saravadhani   <-  Saravadhani x1
+    1  Smt. Anupama Bhagavat   <-  Smt. Anupama Bhagavat x1
+    1  Smt. Anuradha Kuber   <-  Smt. Anuradha Kuber x1
+    1  Smt. G. V. Nirmala   <-  Smt. G V Nirmala x1
+    1  Smt. Geetha Heblikar   <-  Smt. Geeta Heblikar x1 | Smt. Geetha Heblikar x1
+    1  Smt. Hemalatha Mahishi   <-  Smt. Hemalatha Mahishi x2
+    1  Smt. Indu   <-  Smt. Indu x1 | Smt. indu x1
+    1  Smt. M. S. Vidya   <-  Smt. M. S. Vidya x1
+    1  Smt. Nalini Prabhakaran   <-  Smt. Nalini Prabhakaran x1
+    1  Smt. Nemichandra Malhotra   <-  Smt. Nemichandra Malhotra x1
+    1  Smt. Padmini Upadhyaya   <-  Smt. Padmini Upadhyaya x2
+    1  Smt. Pramada Upadhya   <-  Smt. Pramada Upadhya x2
+    1  Smt. Ramya Ramani Sangadigarinda   <-  Smt. Ramya Ramani Sangadigarinda x1
+    1  Smt. Shobha Shashidhar Shishyarinda   <-  Smt. Shobha Shashidhar Shishyarinda x1
+    1  Smt. Smriti   <-  Smt. Smriti x1 | Smt. smriti x1
+    1  Smt. Srilalita Roopanagudi   <-  Smt. Srilalita Roopanagudi x2
+    1  Smt. Vasundhara Desai Mahapurusha   <-  Smt. Vasundhara Desai Mahapurusha x1
+    1  Sri A. J. Sadashiva   <-  Sri A J Sadashiva x1
+    1  Sri Abhijith Shenoy   <-  Sri Abhijith Shenoy x2
+    1  Sri Aditya Khand Ve   <-  Sri Aditya Khand Ve x1 | Sri Aditya Khandve x1
+    1  Sri Akash Balakrishna   <-  Sri Akash Balakrishna x1
+    1  Sri Ananta Hegade   <-  Sri Ananta Hegade x2
+    1  Sri Aravinda Atreya   <-  Sri Aravind Atreya x1 | Sri Aravinda Atreya x1
+    1  Sri Ashwinikumara Bhatta   <-  Sri Ashwinikumara Bhatta x1
+    1  Sri B. R. Prabhakar   <-  Sri B. R. Prabhakar x1
+    1  Sri B. S. Chandrashekar   <-  Sri B S Chandrashekar x2
+    1  Sri B. S. Manohar   <-  Sri B. S. Manohar x2
+    1  Sri B. S. Nagaraj   <-  Sri B. S. Nagaraj x1
+    1  Sri B. V. Kedilaya   <-  Sri B V Kedilaya x1
+    1  Sri B. V. Kumar   <-  Sri B. V. Kumar x1
+    1  Sri Belimatha Swamiji   <-  Sri Belimatha Swamiji x1
+    1  Sri C. K. Sridhar   <-  Sri C K Sridhar x1
+    1  Sri C. Srinivasaraju   <-  Sri C Srinivasaraju x1
+    1  Sri Chandrakanta Rao   <-  Sri Chandrakanta Rao x1 | Sri Chandrakanth Rao x1
+    1  Sri Deepak Paramashivan   <-  Sri Deepak Paramashivan x2
+    1  Sri Dheerendra   <-  Sri Dheerendra x2
+    1  Sri G. Anil Kumar   <-  Sri G Anil Kumar x2
+    1  Sri G. Jnananda   <-  Sri G Jnananda x1
+    1  Sri Gangavati Pranesh   <-  Sri Gangavati Pranesh x1
+    1  Sri Go Ru Chennabasappa   <-  Sri Go Ru Chennabasappa x1
+    1  Sri Goutham   <-  Sri Goutham x1
+    1  Sri H. C. Nagendra   <-  Sri H. C. Nagendra x1
+    1  Sri H. N. L. N. Simha   <-  Sri H. N. L. N. Simha x1
+    1  Sri H. V. Srikanthan   <-  Sri H. V. Srikanthan x1
+    1  Sri Harikrishna S. Holla   <-  Sri Harikrishna S Holla x1
+    1  Sri Hemanth Joshi   <-  Sri Hemanth Joshi x2
+    1  Sri Hindol Deb Sangadigaru   <-  Sri Hindol Deb Sangadigaru x1
+    1  Sri K. C. Raghu   <-  Sri K. C. Raghu x1
+    1  Sri K. H. Gopalakrishnegowda   <-  Sri K H Gopalakrishnegowda x2
+    1  Sri K. P. Heetha Krishnan   <-  Sri K P Heetha Krishnan x1
+    1  Sri K. V. R. Tagore   <-  Sri K V R Tagore x2
+    1  Sri Krishnendra Samarth   <-  Sri Krishnendra Samarth x1
+    1  Sri Kunal Gunjal   <-  Sri Kunal Gunjal x2
+    1  Sri L. A. Ravi Subramanya   <-  Sri L A Ravi Subramanya x2
+    1  Sri M. D. Koushik   <-  Sri M. D. Koushik x1
+    1  Sri M. Jayarama Adiga   <-  Sri M Jayarama Adiga x1
+    1  Sri M. R. Srinivasa Murthy   <-  Sri M R Srinivasa Murthy x1 | Sri M. R. Srinivasa Murthy x1
+    1  Sri Mahabalamurthy Kodlekere   <-  Sri Mahabalamurthy Kodlekere x1
+    1  Sri Mahadevaiah Karadalli   <-  Sri Mahadevaiah Karadalli x1
+    1  Sri Mahesh Krishna Murthy   <-  Sri Mahesh Krishna Murthy x1 | Sri Mahesh Krishnamurthy x1
+    1  Sri Manjunatha Hegade   <-  Sri Manjunatha Hegade x2
+    1  Sri Manohar Patavardhan   <-  Sri Manohar Patavardhan x1
+    1  Sri Mantap Prabhakara Upadhya   <-  Sri Mantap Prabhakara Upadhya x2
+    1  Sri N. G. Chandrashekaraiah   <-  Sri N. G. Chandrashekaraiah x1
+    1  Sri N. Nityananda   <-  Sri N Nityananda x1 | Sri N. Nityananda x1
+    1  Sri N. S. Sridharamurthy   <-  Sri N S Sridharamurthy x1
+    1  Sri N. Sachidananda Hegade   <-  Sri N Sachidananda Hegade x1
+    1  Sri N. V. Muralidharan   <-  Sri N V Muralidharan x2
+    1  Sri N. Vittal   <-  Sri N Vittal x1 | Sri N. Vittal x1
+    1  Sri Nagendrashastry   <-  Sri Nagendrashastry x1
+    1  Sri Narayanadasa   <-  Sri Narayanadasa x2
+    1  Sri Nayan Yavgal   <-  Sri Nayan Yavgal x1
+    1  Sri Nirnalli Ganapathi   <-  Sri Nirnalli Ganapathi x2
+    1  Sri P. Krishna Bhat   <-  Sri P Krishna Bhat x2
+    1  Sri P. S. Rajagopal   <-  Sri P S Rajagopal x2
+    1  Sri Prajwal Aachar   <-  Sri Prajwal Aachar x1 | Sri Prajwal Achar x1
+    1  Sri Prashanth S. Iyengar   <-  Sri Prashanth S Iyengar x2
+    1  Sri R. K. Srinivasamurthy   <-  Sri R. K. Srinivasamurthy x1
+    1  Sri Raghavendra Hebbalalu   <-  Sri Raghavendra Hebbalalu x2
+    1  Sri Raghunanadan   <-  Sri Raghunanadan x1
+    1  Sri Rajaramamurthy   <-  Sri Rajaramamurthy x1
+    1  Sri Ramachandra K. B. S.   <-  Sri Ramachandra K B S x2
+    1  Sri Raveendra Soragavi   <-  Sri Raveendra Soragavi x1
+    1  Sri Ravishankar Mishra   <-  Sri Ravishankar Mishra x2
+    1  Sri Rohith Bharadwaj   <-  Sri Rohith Bharadwaj x1
+    1  Sri S. Diwakar   <-  Sri S Diwakar x1
+    1  Sri S. Hiriyanna   <-  Sri S Hiriyanna x1
+    1  Sri S. Ravi   <-  Sri S Ravi x2
+    1  Sri S. Sitaramu   <-  Sri S Sitaramu x1
+    1  Sri S. V. Jayasheelarao   <-  Sri S. V. Jayasheelarao x1
+    1  Sri Sameer V. Kulkarni   <-  Sri Sameer V Kulkarni x1 | Sri Sameer V. Kulkarni x1
+    1  Sri Shivarudra Swamiji   <-  Sri Shivarudra Swamiji x1
+    1  Sri Soli J. Sorabjee   <-  Sri Soli J Sorabjee x1 | Sri Soli J. Sorabjee x1
+    1  Sri Sri Pejavara Mathadheshwararu   <-  Sri Sri Pejavara Mathadheshwararu x1 | Sri Sri Pejavara Mathadhishvararu x1
+    1  Sri Srinivas T. Bidari   <-  Sri Srinivas T Bidari x2
+    1  Sri Sripada Gadde   <-  Sri Sripada Gadde x2
+    1  Sri Srungeshwara Sharma   <-  Sri Srungeshwara Sharma x2
+    1  Sri Surya Upadhyay   <-  Sri Surya Upadhyay x2
+    1  Sri T. K. Ranganath   <-  Sri T. K. Ranganath x2
+    1  Sri T. R. Mahadevaiah   <-  Sri T. R. Mahadevaiah x1
+    1  Sri T. S. Krishna Murthy   <-  Sri T S Krishna Murthy x1
+    1  Sri Vem Nagaraj   <-  Sri Vem Nagaraj x1
+    1  Sri Vijay Patil   <-  Sri Vijay Patil x1
+    1  Sri Vinay Sharva   <-  Sri Vinay Sharva x1
+    1  Sri Vinyas Sridhar   <-  Sri Vinyas Sridhar x1
+    1  Sri Vishwajith Borvankar   <-  Sri Vishwajith Borvankar x2
+    1  Sudheer Krishnaswami Kesari   <-  Sudheer Krishnaswami Kesari x1
+    1  Swami Japasiddhanandaji Maharaj   <-  Swami Japasiddhanandaji Maharaj x2
+    1  T. N. Prabhakar   <-  T N Prabhakar x1
+    1  Thanmay Supramaodh   <-  Thanmay Supramaodh x1
+    1  Ustaad Shakir Khan   <-  Ustaad Shakir Khan x2
+    1  V. S. Shankaranarayana   <-  V S Shankaranarayana x2
+    1  Vidushi Akshata Rudrapatna   <-  Vidushi Akshata Rudrapatna x2
+    1  Vidushi Anjali Sriram   <-  Vidushi Anjali Sriram x1
+    1  Vidushi B. Rashmi   <-  Vidushi B. Rashmi x1
+    1  Vidushi Chandana Bala Kalyana   <-  Vidushi Chandana Bala Kalyana x1
+    1  Vidushi Charulatha Ramanujam   <-  Vidushi Charulatha Ramanujam x2
+    1  Vidushi Deepa   <-  Vidushi Deepa x2
+    1  Vidushi Divyasree Ranganath   <-  Vidushi Divyasree Ranganath x1
+    1  Vidushi Dr. H. G. Veena   <-  Vidushi Dr H G Veena x2
+    1  Vidushi Dr. T. S. Satyavati   <-  Vidushi Dr. T. S. Satyavati x1
+    1  Vidushi Ganasree Srinivasalu   <-  Vidushi Ganasree Srinivasalu x1
+    1  Vidushi Kaladhari Bhavani   <-  Vidushi Kaladhari Bhavani x1
+    1  Vidushi Kalavathy Avadhuth   <-  Vidushi Kalavathy Avadhuth x1
+    1  Vidushi Lakshmi Sriram   <-  Vidushi Lakshmi Sriram x1
+    1  Vidushi M. K. Tejaswini   <-  Vidushi M K Tejaswini x1
+    1  Vidushi Madhura Vishwanath   <-  Vidushi Madhura Vishwanath x1
+    1  Vidushi Madhuvanti Boregaonkar   <-  Vidushi Madhuvanti Boregaonkar x1
+    1  Vidushi Pranamita Roy   <-  Vidushi Pranamita Roy x2
+    1  Vidushi Radhika Kannan   <-  Vidushi Radhika Kannan x2
+    1  Vidushi Rekha Dinesh Shirasi   <-  Vidushi Rekha Dinesh Shirasi x1
+    1  Vidushi Renuka Rudrapatna   <-  Vidushi Renuka Rudrapatna x1
+    1  Vidushi Roopa   <-  Vidushi Roopa x2
+    1  Vidushi Roopasri Shankar   <-  Vidushi Roopasri Shankar x2
+    1  Vidushi Samana Bhat Kutpadi   <-  Vidushi Samana Bhat Kutpadi x2
+    1  Vidushi Sangeeta Katti   <-  Vidushi Sangeeta Katti x1
+    1  Vidushi Shanta Nagamangala   <-  Vidushi Shanta Nagamangala x2 | Shanta Nagamangala x1
+    1  Vidushi Shashikala Arunadani   <-  Vidushi Shashikala Arunadani x1
+    1  Vidushi Shivani Marulkar   <-  Vidushi Shivani Marulkar x2
+    1  Vidushi Shreya Udupa   <-  Vidushi Shreya Udupa x1
+    1  Vidushi Shwetha Venkatesh   <-  Vidushi Shwetha Venkatesh x1
+    1  Vidushi Smt. Anupama Sreemali   <-  Vidushi Smt. Anupama Sreemali x1
+    1  Vidushi Smt. Hiranmayi Sameer Kulkarni   <-  Vidushi Smt. Hiranmayi Sameer Kulkarni x2
+    1  Vidushi Smt. Kritika   <-  Vidushi Smt. Kritika x1
+    1  Vidushi Soudamini Venkatesh   <-  Vidushi Soudamini Venkatesh x2
+    1  Vidushi Srimata Ramanand   <-  Vidushi Srimata Ramanand x1
+    1  Vidushi Sukanya Ramgopal   <-  Vidushi Sukanya Ramgopal x1
+    1  Vidushi Suma Venkatesh   <-  Vidushi Suma Venkatesh x1
+    1  Vidushi Vani Manjunath   <-  Vidushi Vani Manjunath x1
+    1  Vidushi Vasudha Balakrishna   <-  Vidushi Vasudha Balakrishna x1
+    1  Vidwan A. P. Phatak   <-  Vidwan A P Phatak x2
+    1  Vidwan Aanuru Ananthakrishna Sharma   <-  Vidwan Aanuru Ananthakrishna Sharma x1
+    1  Vidwan Akshay Anand   <-  Vidwan Akshay Anand x2
+    1  Vidwan Balachandra Bhatta   <-  Vidwan Balachandra Bhatta x2
+    1  Vidwan Bengalore M. Nishanth   <-  Vidwan Bengalore M. Nishanth x1 | Vidwan Bengaluru M. Nishanth x1
+    1  Vidwan Chandrakanth   <-  Vidwan Chandrakanth x1
+    1  Vidwan D. Balakrishna   <-  Vidwan D Balakrishna x1 | Vidwan D. Balakrishna x1
+    1  Vidwan Ganapathy Bhat   <-  Vidwan Ganapathy Bhat x2
+    1  Vidwan Hemmige S. Prashant   <-  Vidwan Hemmige S. Prashant x1
+    1  Vidwan Ishwar Iyer   <-  Vidwan Ishwar Iyer x2
+    1  Vidwan Janardhana Hegade   <-  Vidwan Janardhana Hegade x2
+    1  Vidwan M. B. Hariharan   <-  Vidwan M. B. Hariharan x1
+    1  Vidwan M. S. Vinayaka   <-  Vidwan M. S. Vinayaka x1
+    1  Vidwan Mahesh Swami   <-  Vidwan Mahesh Swami x2
+    1  Vidwan Matturu V. Vishwajith   <-  Vidwan Matturu V. Vishwajith x2
+    1  Vidwan Mudnuru V. Raghuram   <-  Vidwan Mudnuru V. Raghuram x1
+    1  Vidwan Mysuru N. Srinath   <-  Vidwan Mysuru N Srinath x2
+    1  Vidwan Mysuru Nagaraj   <-  Vidwan Mysuru Nagaraj x1
+    1  Vidwan N. Lakshminarayanabhatta   <-  Vidwan N Lakshminarayanabhatta x1
+    1  Vidwan R. K. Padmanabha   <-  Vidwan R. K. Padmanabha x2
+    1  Vidwan R. Paramashivan   <-  Vidwan R. Paramashivan x1
+    1  Vidwan R. Vasudevan   <-  Vidwan R. Vasudevan x1
+    1  Vidwan S. R. Vinay   <-  Vidwan S. R. Vinay x1
+    1  Vidwan S. Vasudevrao   <-  Vidwan S Vasudevrao x1 | Vidwan S. Vasudevrao x1
+    1  Vidwan Saketaraman   <-  Vidwan Saketaraman x2
+    1  Vidwan Sanjay Nag   <-  Vidwan Sanjay Nag x1
+    1  Vidwan Sankotai Harihara Balasubrahmanya   <-  Vidwan Sankotai Harihara Balasubrahmanya x1 | Vidwan Shankotai Harihara Balasubramanya x1
+    1  Vidwan Sri Mattur Ashwathanarayana Avadani   <-  Vidwan Sri Mattur Ashwathanarayana Avadani x1
+    1  Vidwan Sridhar Sagar   <-  Vidwan Sridhar Sagar x1
+    1  Vidwan Sriharibhat N. H.   <-  Vidwan Srihari Bhat x1 | Vidwan Sriharibhat N H x1
+    1  Vidwan Srikantabhat   <-  Vidwan Srikantabhat x1
+    1  Vidwan Srinivas Prasanna   <-  Vidwan Srinivas Prasanna x2
+    1  Vidwan Tejasvi Raghunath   <-  Vidwan Tejasvi Raghunath x1
+    1  Vidwan Tiruvananthapuram S. Mahadevan   <-  Vidwan Tiruvanantapuram S Mahadevan x1 | Vidwan Tiruvananthapuram S Mahadevan x1
+    1  Vidwan V. Subramanyan   <-  Vidwan V Subramanyan x1 | Vidwan V. Subramanyan x1
+    1  Vidwan Vashidhara   <-  Vidwan Vashidhara x1
+    1  Vidwan Vivek Sadashivam   <-  Vidwan Vivek Sadashivam x2
+    1  Vismaya Supramaodh   <-  Vismaya Supramaodh x1

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lecture Library | Chandan</title>
+  <meta name="description" content="A searchable, filterable index of thousands of hours of Kannada and Sanskrit lectures from the GIPA Live Events YouTube channel: filter by speaker, topic, kavi or author, kavya, and more.">
+  <meta name="theme-color" content="#FFE8CF">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/lectures.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><radialGradient id="bs" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FFF3B0"/><stop offset=".6" stop-color="#FFC03A"/><stop offset="1" stop-color="#F58B4C"/></radialGradient></defs><g stroke="#F58B4C" stroke-width="2" stroke-linecap="round"><path d="M16 2v4M16 26v4M2 16h4M26 16h4M6.1 6.1l2.8 2.8M23.1 23.1l2.8 2.8M6.1 25.9l2.8-2.8M23.1 8.9l2.8-2.8"/></g><circle cx="16" cy="16" r="7" fill="url(#bs)"/></svg>Chandan</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="lectures.html" aria-current="page">Lecture Library</a></li>
+          <li><a href="admire.html">People I Admire</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="scene">
+    <div class="wrap wide">
+      <span class="eyebrow">Featured project</span>
+      <h1>Lecture Library</h1>
+      <p class="lead">An index of the lectures on the <a href="https://www.youtube.com/@GIPALiveEvents" rel="noopener">GIPA Live Events</a> YouTube channel, organised so you can find them by speaker, topic, kavi or author, and kavya.</p>
+    </div>
+  </section>
+
+  <main id="main" class="wrap wide">
+    <p class="small muted lib-note">
+      Unofficial index. Every lecture plays on YouTube; all rights remain with the Gokhale Institute of Public Affairs
+      and the speakers. Speaker, topic and author tags were compiled from video titles, playlists and descriptions,
+      so a few may be imperfect.
+    </p>
+
+    <noscript><p class="empty">This page needs JavaScript to filter the library. You can still browse the channel directly on YouTube.</p></noscript>
+
+    <div class="lib-stats" id="lib-stats" aria-hidden="true"></div>
+
+    <div class="lib-search">
+      <label class="sr-only" for="q">Search lectures</label>
+      <input id="q" type="search" placeholder="Search a speaker, kavi, text or topic, e.g. “Kuvempu”, “Raghuvamsha”, “Arjun Bharadwaj”" autocomplete="off" spellcheck="false">
+      <button type="button" class="btn ghost" id="filters-toggle" aria-expanded="false" aria-controls="facets">Filters</button>
+    </div>
+
+    <div class="lib" id="lib">
+      <aside class="facets" id="facets" aria-label="Filters"></aside>
+
+      <section class="results" aria-labelledby="results-heading">
+        <div class="results-bar">
+          <h2 id="results-heading" class="results-count" aria-live="polite">Loading the library…</h2>
+          <div class="results-controls">
+            <div class="seg" role="group" aria-label="View">
+              <button type="button" data-view="series" aria-pressed="true">Series</button>
+              <button type="button" data-view="lectures" aria-pressed="false">Individual lectures</button>
+            </div>
+            <label class="sort">
+              <span class="sr-only">Sort by</span>
+              <select id="sort">
+                <option value="views">Most viewed</option>
+                <option value="recent">Newest upload</option>
+                <option value="lecturenew">Newest lecture date</option>
+                <option value="oldest">Oldest lecture date</option>
+                <option value="title">Title A–Z</option>
+                <option value="size">Most lectures</option>
+                <option value="long">Longest total time</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="active" id="active" aria-label="Active filters"></div>
+        <div id="list" class="list"></div>
+        <div class="more" id="more"></div>
+        <p class="small muted" id="copy-row" hidden>
+          <button type="button" class="linkbtn" id="copy-link">Copy a link to this filtered view</button>
+          <span id="copy-msg" aria-live="polite"></span>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p class="shloka" lang="sa">तमसो मा ज्योतिर्गमय</p>
+      <p class="small"><em>“Lead me from darkness to light.”</em> Brihadaranyaka Upanishad</p>
+      <p>© 2026 Chandan · Department of Electrical Engineering, Indian Institute of Science, Bengaluru · Hosted on GitHub Pages</p>
+      <p class="small">Lecture index generated <span id="gen-date">—</span>.</p>
+    </div>
+  </footer>
+  <script src="assets/lectures.js" defer></script>
+</body>
+</html>

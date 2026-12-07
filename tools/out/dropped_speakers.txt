@@ -1,0 +1,12 @@
+# speaker strings found in descriptions but not accepted (no honorific, unknown person)
+   5  Shastrachikitsa Tajnarinda
+   4  Pandit
+   2  Wenzins Technologies
+   1  Ashok
+   1  Shankarabharanam
+   1  Neelambari Tandadavarinda
+   1  Shruti Bode
+   1  Makkalu
+   1  G. N. Narasimhamurthy
+   1  Rangaputthali
+   1  Mahamahopadyaya
