@@ -14,7 +14,7 @@ Everything inside `tools/` is only needed when you want to rebuild the index. Yo
 
 ## Refreshing when the channel gets new lectures
 
-1. Install yt-dlp once: `brew install yt-dlp` (or `pip install yt-dlp`).
+1. Install yt-dlp once: `pip install yt-dlp` (or `brew install yt-dlp` if you use Homebrew).
 2. From this folder's parent, run:
 
    ```bash

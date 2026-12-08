@@ -3,7 +3,7 @@
 #
 #   bash tools/fetch_channel.sh
 #
-# Needs yt-dlp (https://github.com/yt-dlp/yt-dlp):   brew install yt-dlp     (or: pip install yt-dlp)
+# Needs yt-dlp (https://github.com/yt-dlp/yt-dlp):   pip install yt-dlp     (or: brew install yt-dlp)
 # The channel listing and the playlists are re-read every time (a few minutes); the slow part, the
 # per-video details (description, dates), is fetched only for videos that are new since the last run.
 #
@@ -18,7 +18,7 @@ DATA=data
 WORK="$(mktemp -d)"
 mkdir -p "$DATA"
 trap 'rm -rf "$WORK"' EXIT
-command -v "$YT" >/dev/null || { echo "yt-dlp not found. Install it with: brew install yt-dlp"; exit 1; }
+command -v "$YT" >/dev/null || { echo "yt-dlp not found. Install it with: pip install yt-dlp"; exit 1; }
 
 # keep NEW only if it has at least 90% as many lines as OLD (or OLD does not exist yet)
 accept() {  # accept NEW OLD

@@ -3,17 +3,18 @@
 Personal website of Chandan, PhD scholar, Electrical Engineering, IISc.
 
 Plain HTML, CSS and a little JavaScript, with no build step. GitHub Pages serves the files as they are.
-The look is a sunrise: a warm apricot page with light-sky-blue accents, and a "pre-dawn" version for dark mode.
+The look is a sunrise: a warm apricot page with light-sky-blue tiles. There is a single light theme (no dark mode).
 
 ## Structure
 
-- `index.html`: Home (intro, teaching highlights, Lecture Library teaser, contact)
+- `index.html`: Home, in this order: About me, Research and teaching, Lecture Library, People I admire, contact
 - `teaching.html`: all TA-ships, with course details from the NPTEL pages
-- `publications.html`: papers (empty for now)
+- `publications.html`: papers (from the CV and Google Scholar)
 - `lectures.html`: the Lecture Library, a searchable index of the GIPA Live Events lectures
-- `admire.html`: people I admire (with links into the Lecture Library)
+- `admire.html`: people I admire, with portraits and links into the Lecture Library
 - `assets/style.css`: all styling. Change the colours at the top (`:root`; the dark block is below it).
-- `assets/sunrise-day.svg`, `assets/sunrise-dawn.svg`: the hero illustration (light and dark)
+- `assets/sunrise-day.svg`: the hero illustration
+- `assets/img/`: photos. `chandan.jpg` is the portrait in the hero (replace the file to change it, keep it square); the others are the people on the admire page, with credits on that page
 - `assets/lectures.css`, `assets/lectures.js`: the Lecture Library
 - `assets/lectures-data.json`, `assets/lectures-summary.json`: the library's index (generated, do not edit by hand)
 - `assets/home.js`: fills the Lecture Library teaser on the home page
@@ -23,7 +24,7 @@ The look is a sunrise: a warm apricot page with light-sky-blue accents, and a "p
 
 - **Add a course:** in `teaching.html`, copy an `<article class="card course">` block and edit it.
 - **Add a paper:** in `publications.html`, follow the commented example.
-- **Add a person:** in `admire.html`, copy an `<article class="card person">` block.
+- **Add a person:** in `admire.html`, copy an `<article class="card person">` block, put a square photo in `assets/img/`, and keep the credit line (public-domain or openly licensed images are on Wikimedia Commons).
 - **Add contact links** (email, LinkedIn, Google Scholar): see the comment in the Contact section of `index.html`.
 - **Add a new page:** copy `publications.html`, rename it, edit the content, then add a
   `<li><a href="newpage.html">Name</a></li>` line to the `<nav>` in every page.
@@ -31,7 +32,7 @@ The look is a sunrise: a warm apricot page with light-sky-blue accents, and a "p
 ## Refreshing the Lecture Library (monthly)
 
 ```bash
-bash tools/fetch_channel.sh      # needs yt-dlp: brew install yt-dlp
+bash tools/fetch_channel.sh      # needs yt-dlp: pip install yt-dlp
 git add -A && git commit -m "Refresh lecture index" && git push
 ```
 
